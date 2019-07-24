@@ -1,0 +1,3 @@
+Caliper Calls
+
+We hold a weekly meeting every Wednesday at 3pm UTC ... you can find more details on this meeting within the [Hyperledger Calendar](https://calendar.google.com/calendar/embed?src=linuxfoundation.org_nf9u64g9k9rvd9f8vp4vur23b0@group.calendar.google.com&ctz=UTC&pli=1), but if you don't want to go there then simply join us at the correct time by following this link: https://zoom.us/my/hyperledger.community
